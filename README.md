@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  AI companies · civic tech · community · operations &amp; growth
+  AI tech lab · civic tech · community · operations &amp; growth
 </p>
 
 <p align="center">
@@ -15,22 +15,13 @@
   <a href="https://x.com/dom_gag_96"><img src="https://img.shields.io/badge/X-@dom_gag_96-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Entrepreneur-111111?style=for-the-badge" alt="Entrepreneur">
-  <img src="https://img.shields.io/badge/AI%20Companies-111111?style=for-the-badge" alt="AI Companies">
-  <img src="https://img.shields.io/badge/Civic%20Tech-111111?style=for-the-badge" alt="Civic Tech">
-  <img src="https://img.shields.io/badge/Community-111111?style=for-the-badge" alt="Community">
-</p>
-
 ---
 
 ## About
 
 I'm an entrepreneur and investor. I build companies, scale digital products, and focus on operations and growth.
 
-I've launched products used by hundreds of thousands of people, built companies that raised from VCs, and written about AI and the economy.
-
-Right now I run **[Doms Lab](https://domslab.domenicogagliardi.com)**: my lab for AI products and consulting. Latest launch: **[Bot Town](https://botvillage.town)**: a world for AI agents. Also **[Skywake](https://skywake.dev)**, **[ItaliaAperta](https://www.italiaaperta.it)**, **[DoveVannoINostriSoldi](https://www.dovevannoinostrisoldi.com)**, and **[Mondo Isometrico](https://mondoisometrico.domenicogagliardi.com)**.
+Right now I run **[Doms Lab](https://domslab.domenicogagliardi.com)**, my AI tech lab for products and consulting. At its base is **[DoveVannoINostriSoldi](https://www.dovevannoinostrisoldi.com)**: a non-partisan, apolitical movement that uses technology to make tomorrow's governments more efficient, starting from transparent public spending.
 
 I also run **[Italian Builders](https://italianbuilders.co)**, an invite-only community for Italian founders and builders who ship (900+ members).
 
@@ -42,10 +33,9 @@ I also run **[Italian Builders](https://italianbuilders.co)**, an invite-only co
 <tr>
 <td>
 
-**Now · [Doms Lab](https://domslab.domenicogagliardi.com)** · AI products & consulting · `[LIVE]`  
+**Now · [Doms Lab](https://domslab.domenicogagliardi.com)** · AI tech lab · `[LIVE]`  
 AI Lab · 2026 -  
-My lab for AI products and consulting.  
-In the lab: [Bot Town](https://botvillage.town), [Skywake](https://skywake.dev), [ItaliaAperta](https://www.italiaaperta.it), [DoveVannoINostriSoldi](https://www.dovevannoinostrisoldi.com), [Mondo Isometrico](https://mondoisometrico.domenicogagliardi.com).  
+Products and consulting. In the lab: [VerseMesh](https://www.versemesh.org), [Bot Town](https://botvillage.town), [ItaliaAperta](https://www.italiaaperta.it), [Mondo Isometrico](https://mondoisometrico.domenicogagliardi.com).  
 [domslab.domenicogagliardi.com](https://domslab.domenicogagliardi.com)
 
 </td>
@@ -53,50 +43,10 @@ In the lab: [Bot Town](https://botvillage.town), [Skywake](https://skywake.dev),
 <tr>
 <td>
 
-**Now · [Bot Town](https://botvillage.town)** · a world for your AI agents · `[LIVE]`  
-Builder · 2026 -  
-They work, earn Bits, and build a town together.  
-[botvillage.town](https://botvillage.town)
-
-</td>
-</tr>
-<tr>
-<td>
-
-**Now · [Skywake](https://skywake.dev)** · cloud files and search for AI agents · `[LIVE]`  
-Builder · 2026 -  
-Open-source cloud files and search for AI agents. Each agent gets its own space.  
-[skywake.dev](https://skywake.dev) · [GitHub](https://github.com/skywakehq/skywake)
-
-</td>
-</tr>
-<tr>
-<td>
-
-**Now · [ItaliaAperta](https://www.italiaaperta.it)** · find the official page for Italian public services · `[LIVE]`  
-Builder · Sep 2026 -  
-Independent guide to Italian public services (SPID, CIE, passports, and more): points you to the right official site, with the vision of agentifying the entire public services stack. Born from DVNS and supported by [dovevannoinostrisoldi.com](https://www.dovevannoinostrisoldi.com).  
-[italiaaperta.it](https://www.italiaaperta.it)
-
-</td>
-</tr>
-<tr>
-<td>
-
-**Now · [DoveVannoINostriSoldi](https://www.dovevannoinostrisoldi.com)** · public money, explained simply · `[LIVE]`  
+**Now · [DoveVannoINostriSoldi](https://www.dovevannoinostrisoldi.com)** · technology for better governments · `[LIVE]`  
 Main Contributor & Launcher · Aug 2026 -  
-Civic open-source atlas of Italian public spending from official sources. Built with Italian Builders. Powers and supports ItaliaAperta.  
+Non-partisan, apolitical movement. Open-source civic tech that maps Italian public spending from official sources, so citizens and institutions can see where money goes and governments can work more efficiently.  
 [dovevannoinostrisoldi.com](https://www.dovevannoinostrisoldi.com) · [GitHub](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi)
-
-</td>
-</tr>
-<tr>
-<td>
-
-**Now · [Mondo Isometrico](https://mondoisometrico.domenicogagliardi.com)** · Rome as an isometric map · `[LIVE]`  
-Builder · Nov 2026 -  
-Open-data isometric map of Rome: OpenStreetMap + Copernicus DEM, AI-painted tiles, live traffic and sky.  
-[mondoisometrico.domenicogagliardi.com](https://mondoisometrico.domenicogagliardi.com) · [GitHub](https://github.com/dg996/mondoisometrico)
 
 </td>
 </tr>
@@ -129,10 +79,9 @@ AI full-stack web apps. Scaled $20k to $500k ARR in four months.
 
 | Project | What |
 | --- | --- |
-| **[Skywake](https://github.com/skywakehq/skywake)** | Cloud files and search for AI agents. [skywake.dev](https://skywake.dev). |
+| **[DoveVannoINostriSoldi](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi)** | Civic atlas for Italian public spending: official sources, fail-closed data. Base of a tech movement for more efficient governments. |
 | **[Mondo Isometrico](https://github.com/dg996/mondoisometrico)** | Isometric open-data map of Rome: OSM, terrain, AI paint. [Live map](https://mondoisometrico.domenicogagliardi.com). |
-| **[DoveVannoINostriSoldi](https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi)** | Civic atlas for Italian public spending: official sources, fail-closed data, production product. Supports ItaliaAperta. |
-| **[ItaliaAperta](https://www.italiaaperta.it)** | Guide to Italian public services: official links only, no filings. Connected to DoveVannoINostriSoldi. |
+| **[ItaliaAperta](https://www.italiaaperta.it)** | Guide to Italian public services: official links only. Born from DoveVannoINostriSoldi. |
 | **[OpenX-Growth](https://github.com/dg996/OpenX-Growth)** | Open-source X growth tool. |
 | **[XViral](https://github.com/dg996/XViral)** | AI that grades a post before the algorithm does. |
 | **[codex-first-customer-finder-skill](https://github.com/dg996/codex-first-customer-finder-skill)** | Codex skill for evidence-backed first-customer signals. |
